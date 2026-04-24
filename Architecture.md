@@ -69,7 +69,6 @@ sequenceDiagram
         Inventory-->>Bus: StockCommittedEvent
         Bus-->>Shipping: StockCommittedEvent
         Shipping-->>Bus: ShipmentCreatedEvent
-        ... Shipping transitions ...
         Shipping-->>Bus: ShipmentDispatchedEvent
         Shipping-->>Bus: ShipmentDeliveredEvent
     else Insufficient stock
