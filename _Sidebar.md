@@ -8,6 +8,10 @@
 - [Integration-Events](Integration-Events)
 - [Shared-Library](Shared-Library)
 
+**Diagrams**
+- [Diagram-Saga](Diagram-Saga)
+- [Diagram-Outbox](Diagram-Outbox)
+
 **Services**
 - [API Gateway](Service-API-Gateway)
 - [Auth](Service-Auth)
@@ -17,6 +21,7 @@
 - [Inventory](Service-Inventory)
 - [Shipping](Service-Shipping)
 - [Payment](Service-Payment)
+- [Saga](Service-Saga)
 
 **Reference**
 - [API-Reference](API-Reference)
